@@ -30,16 +30,16 @@
   ],
   "agent_skills": [
     {
-      "folder": "./skills/diagnose-breakdown"
+      "folder": "skills/diagnose-breakdown"
     },
     {
-      "folder": "./skills/downtime-report"
+      "folder": "skills/downtime-report"
     },
     {
-      "folder": "./skills/failed-inspection-report"
+      "folder": "skills/failed-inspection-report"
     },
     {
-      "folder": "./skills/setup-check"
+      "folder": "skills/setup-check"
     }
   ]
 }

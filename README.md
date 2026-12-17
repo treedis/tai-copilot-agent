@@ -18,7 +18,7 @@ plugin (`treedis/tai-claude-plugin`). Status: not tested in Copilot yet.
 | Restrict usage by org | My organization only (test) |
 | Restrict usage by app | Any Teams app |
 | Client ID | `https://raw.githubusercontent.com/treedis/tai-copilot-agent/main/client.json` |
-| Client secret | None. Treedis uses PKCE and ignores a secret |
+| Client secret | `no-secret-pkce-only`. Filler text, not a secret: the portal wants 10 characters or more, Treedis uses PKCE and ignores it |
 | Authorization endpoint | `https://treedis.com/admin/oauth/authorize?resource=https%3A%2F%2Ftreedis.com%2Fmcp` |
 | Token endpoint | `https://api-cw.treedis.com/v1/api/oauth2/token` |
 | Refresh endpoint | `https://api-cw.treedis.com/v1/api/oauth2/token` |
@@ -28,6 +28,12 @@ plugin (`treedis/tai-claude-plugin`). Status: not tested in Copilot yet.
 The `resource` value is in the authorization endpoint because the Treedis
 consent page refuses a request without it, and the Microsoft pages do not say
 that Copilot sends it.
+
+## Package rules of the portal
+
+- The app `version` must not start with 0.
+- `agent_skills` folders have no leading `./`. The Microsoft docs show one, but
+  the portal then does not find `SKILL.md`.
 
 ## Build and test
 
