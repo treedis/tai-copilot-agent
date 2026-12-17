@@ -1,6 +1,6 @@
 {
   "schema_version": "v2.4",
-  "name_for_human": "Treedis",
+  "name_for_human": "TAI Vision",
   "namespace": "treedis",
   "description_for_human": "Reads and updates your Treedis Connected Workers Workspace.",
   "description_for_model": "Use for questions about the user's plant: assets, sensor readings, alerts, machine states, work orders, work requests, inspections, CAPAs, hazards, permits, manuals and procedures in Treedis Connected Workers. Writes need the user's yes first.",

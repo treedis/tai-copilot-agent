@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.28/MicrosoftTeams.schema.json",
   "manifestVersion": "1.28",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "id": "f29809f2-b53f-4184-851a-127c4ce1a899",
   "developer": {
     "name": "Treedis",
@@ -10,12 +10,12 @@
     "termsOfUseUrl": "https://treedis.com/terms-of-use/"
   },
   "name": {
-    "short": "TAI",
-    "full": "TAI by Treedis"
+    "short": "TAI Vision",
+    "full": "TAI Vision by Treedis"
   },
   "description": {
     "short": "Ask about your machines, alerts, work orders and manuals in Treedis.",
-    "full": "TAI connects Microsoft 365 Copilot to your Treedis Connected Workers Workspace. Diagnose a breakdown, report on a failed inspection, report on downtime and check the setup, from your assets, sensor readings, alerts, work orders, manuals and safety records. You need a Treedis account."
+    "full": "TAI Vision connects Microsoft 365 Copilot to your Treedis Connected Workers Workspace. Diagnose a breakdown, report on a failed inspection, report on downtime and check the setup, from your assets, sensor readings, alerts, work orders, manuals and safety records. You need a Treedis account."
   },
   "icons": {
     "color": "color.png",
