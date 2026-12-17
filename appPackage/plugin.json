@@ -4,7 +4,80 @@
   "namespace": "treedis",
   "description_for_human": "Reads and updates your Treedis Connected Workers Workspace.",
   "description_for_model": "Use for questions about the user's plant: assets, sensor readings, alerts, machine states, work orders, work requests, inspections, CAPAs, hazards, permits, manuals and procedures in Treedis Connected Workers. Writes need the user's yes first.",
-  "functions": [],
+  "functions": [
+    {
+      "name": "alert_list"
+    },
+    {
+      "name": "api_write"
+    },
+    {
+      "name": "api_write_schema"
+    },
+    {
+      "name": "asset_health_list"
+    },
+    {
+      "name": "asset_list"
+    },
+    {
+      "name": "dashboard_get"
+    },
+    {
+      "name": "decision_list"
+    },
+    {
+      "name": "event_get"
+    },
+    {
+      "name": "event_list"
+    },
+    {
+      "name": "graph_get"
+    },
+    {
+      "name": "knowledge_get"
+    },
+    {
+      "name": "knowledge_search"
+    },
+    {
+      "name": "location_list"
+    },
+    {
+      "name": "machine_state_list"
+    },
+    {
+      "name": "plant_get"
+    },
+    {
+      "name": "reading_list"
+    },
+    {
+      "name": "safety_get"
+    },
+    {
+      "name": "safety_list"
+    },
+    {
+      "name": "sensor_role_suggest"
+    },
+    {
+      "name": "tai_coverage_get"
+    },
+    {
+      "name": "work_order_get"
+    },
+    {
+      "name": "work_order_list"
+    },
+    {
+      "name": "work_request_list"
+    },
+    {
+      "name": "workspace_setup_get"
+    }
+  ],
   "runtimes": [
     {
       "type": "RemoteMCPServer",
@@ -13,10 +86,36 @@
         "reference_id": "${{TREEDIS_AUTH_CONFIG_ID}}"
       },
       "run_for_functions": [
-        "*"
+        "alert_list",
+        "api_write",
+        "api_write_schema",
+        "asset_health_list",
+        "asset_list",
+        "dashboard_get",
+        "decision_list",
+        "event_get",
+        "event_list",
+        "graph_get",
+        "knowledge_get",
+        "knowledge_search",
+        "location_list",
+        "machine_state_list",
+        "plant_get",
+        "reading_list",
+        "safety_get",
+        "safety_list",
+        "sensor_role_suggest",
+        "tai_coverage_get",
+        "work_order_get",
+        "work_order_list",
+        "work_request_list",
+        "workspace_setup_get"
       ],
       "spec": {
-        "url": "https://treedis.com/mcp"
+        "url": "https://treedis.com/mcp",
+        "mcp_tool_description": {
+          "file": "mcp-tools.json"
+        }
       }
     }
   ]
