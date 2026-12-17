@@ -1,4 +1,4 @@
-"""Fills plugin.json and writes mcp-tools.json in the package work folder.
+"""Fills treedis-action.json and writes mcp-tools.json in the package work folder.
 
 Reads the treedis/cw tool snapshot on stdin. The tool details come from a
 private repo, so mcp-tools.json goes into the package only, never into git.
@@ -10,8 +10,8 @@ import sys
 AUTH_MARK = "${{TREEDIS_AUTH_CONFIG_ID}}"
 WRITE_TOOLS = {"api_write"}
 
-# Copilot accepts only a small part of JSON Schema; with more it fails before
-# it calls the server. The server still checks the full rules on each call.
+# Microsoft documents that function inputs support only a small part of JSON
+# Schema. The server still checks the full rules on each call.
 KEPT_WORDS = ("type", "description", "enum", "required")
 
 
@@ -35,7 +35,7 @@ def simple(schema):
 
 
 work = sys.argv[1]
-plugin_path = os.path.join(work, "plugin.json")
+plugin_path = os.path.join(work, "treedis-action.json")
 with open(plugin_path) as file:
     text = file.read()
 if text.count(AUTH_MARK) != 1:
